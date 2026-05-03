@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uluçınar Afia | Kayıt Ol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-container">
+        <a href="index.html" class="back-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            Ana Sayfaya Dön
+        </a>
+        
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>Aramıza Katılın</h2>
+                <p>Uluçınar Afia'nın taptaze lezzetlerine ulaşmak için hemen hesap oluşturun.</p>
+            </div>
+            
+            <form class="auth-form" id="register-form">
+                <div class="form-group">
+                    <label for="fullname">İsim Soyisim</label>
+                    <input type="text" id="fullname" placeholder="Adınız ve Soyadınız" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Telefon Numarası</label>
+                        <input type="tel" id="phone" placeholder="05XX XXX XX XX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Adresi</label>
+                        <input type="email" id="email" placeholder="ornek@mail.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="floor">Kat Numarası</label>
+                        <input type="text" id="floor" placeholder="Örn: 3. Kat" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="room">Oda Numarası</label>
+                        <input type="text" id="room" placeholder="Örn: 304" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Şifre Belirleyin</label>
+                    <input type="password" id="password" placeholder="En az 6 karakter" required>
+                </div>
+
+                <button type="submit" class="btn-primary btn-full">Kayıt Ol</button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Zaten hesabınız var mı? <a href="login.html">Giriş Yapın</a></p>
+            </div>
+        </div>
+    </div>
+    <script>
+        const form = document.getElementById('register-form');
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const btn = form.querySelector('button[type="submit"]');
+            btn.textContent = 'Kaydediliyor...';
+            btn.disabled = true;
+
+            const userData = {
+                fullname: document.getElementById('fullname').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                floor: document.getElementById('floor').value,
+                room: document.getElementById('room').value,
+                password: document.getElementById('password').value
+            };
+
+            try {
+                const response = await fetch('/api/auth/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(userData)
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    alert('Kayıt Başarılı! Giriş yapabilirsiniz.');
+                    window.location.href = 'login.html';
+                } else {
+                    alert('Hata: ' + data.message);
+                    btn.textContent = 'Kayıt Ol';
+                    btn.disabled = false;
+                }
+            } catch (error) {
+                alert('Bir hata oluştu. Lütfen tekrar deneyin.');
+                btn.textContent = 'Kayıt Ol';
+                btn.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>

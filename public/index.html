@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uluçınar Afia | Premium</title>
+    <!-- Modern and clean Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <img src="https://ulucinar-satis.onrender.com/logo.png" alt="Uluçınar Logo" class="brand-logo">
+            <span class="brand-text">ULUÇINAR</span>
+        </div>
+        <div class="nav-actions">
+            <!-- User Greeting -->
+            <span class="user-greeting" id="user-greeting" style="display:none;"></span>
+            <!-- Cart Icon -->
+            <button class="cart-btn" aria-label="Sepetim">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-badge">0</span>
+            </button>
+            <!-- Hamburger Menu -->
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Menü">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Menü</h2>
+            <button class="close-btn" id="close-btn">&times;</button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item">Ana Sayfa</a>
+            
+            <!-- Ürün Kategorileri -->
+            <div class="nav-category-group">
+                <span class="nav-group-title">Kategoriler (Filtrele)</span>
+                <a href="#" class="nav-sub-item category-filter" data-category="hepsi">Tüm Ürünler</a>
+                <a href="#" class="nav-sub-item category-filter" data-category="kahvaltilik">Kahvaltılık</a>
+                <a href="#" class="nav-sub-item category-filter" data-category="atistirmalik">Atıştırmalık</a>
+                <a href="#" class="nav-sub-item category-filter" data-category="icecek">Doğal İçecekler</a>
+            </div>
+
+            <a href="#" class="nav-item">İletişim</a>
+            
+            <!-- Kayıt Ol / Giriş Yap -->
+            <div class="auth-links">
+                <a href="login.html" class="btn-login">Giriş Yap</a>
+                <a href="register.html" class="btn-register">Kayıt Ol</a>
+            </div>
+        </nav>
+    </aside>
+    <!-- Background overlay -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Main Screen / Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="badge">Yeni Sezon Ürünleri</div>
+            <h1 class="hero-title">ULUÇINAR</h1>
+            <p class="hero-subtitle">Doğallığın ve eşsiz lezzetlerin buluşma noktasına hoş geldiniz.</p>
+            <button class="hero-btn" id="explore-btn">Ürünleri Keşfet</button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <main class="products-section" id="products">
+        <div class="section-header">
+            <h2>Ürünlerimiz</h2>
+            <p id="current-category-text">Tüm Ürünler gösteriliyor</p>
+        </div>
+        
+        <!-- Category Filter Pills (Masaüstü için hızlı erişim) -->
+        <div class="category-pills">
+            <button class="filter-pill active" data-category="hepsi">Hepsi</button>
+            <button class="filter-pill" data-category="kahvaltilik">Kahvaltılık</button>
+            <button class="filter-pill" data-category="atistirmalik">Atıştırmalık</button>
+            <button class="filter-pill" data-category="icecek">İçecekler</button>
+        </div>
+
+        <div class="products-grid">
+            <!-- Kahvaltılık 1 -->
+            <div class="product-card" data-category="kahvaltilik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777036279/nexustrade/products/kn5wudyerjp2a3dgc6kw.jpg" alt="Tatlı">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Kahvaltılık</span>
+                    <h3>Afia Kakaolu Fındık Kreması 400 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺135.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="kahvaltilik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777042027/nexustrade/products/blrzheainmx7cr5ghi4j.jpg" alt="Tatlı">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Kahvaltılık</span>
+                    <h3>Afia Fındık Kreması 350 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺135.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- atıştırmalık1 -->
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777040858/nexustrade/products/klzi4whuwwdoq8y8bzur.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Muz Kremalı Sandviç Bisküvi 60 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺15.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777042623/nexustrade/products/esqdmhlpkptbs66coizh.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Milat Premium Sütlü Dolgulu Çikolata 25 gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺35.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041085/nexustrade/products/vgbnkxugynhsfnwnobt4.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Sence Tuzlu Çubuk Kraker 30 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺12.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+             <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035819/nexustrade/products/vpwr2kmf3u3rdkor1s7k.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Başakköy Tam Buğdaylı Bisküvi 110 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺20.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035867/nexustrade/products/e8yexc6jkvn08vw0mxa4.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Çilek Kremalı Sandviç Bisküvi 60 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺15.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035508/nexustrade/products/lljqvtjbyn6e2o0hf3ro.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afitos Ranch Aromalı Mısır Çerezi 50 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺30.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035572/nexustrade/products/lr3vblmfj49rfvwwqkjx.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afitos süt mısır Aromalı Mısır Çerezi 50 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺30.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035438/nexustrade/products/bdhy1rluofrk2qspdmha.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afitos Peynir Aromalı Mısır Çerezi 50 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺30.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777036154/nexustrade/products/ckey6cybjakoin2hqbyh.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Havuç Tarçınlı Kek 40 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺14.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041280/nexustrade/products/zitdbpbmqluq9ngfswe1.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Tatlı Dost Kakao Kremalı Gofret 140 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺55.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041373/nexustrade/products/yv9xkdi0ggnbcho9abwa.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Vanilya Kremalı Sandviç Bisküvi 60 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺15.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777042828/nexustrade/products/fckw0xkpwv3h6xgz0qh7.png" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Milat Vılux Best Quality Sütlü Çikolata 30 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺30.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041951/nexustrade/products/wko6h2tpdnykqcfox1cd.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afita Kakao Krema Dolgulu Bisküvi 75 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺20.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041448/nexustrade/products/vyndiyb06gplkaj41ues.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afibis Kakao Krema Dolgulu Bisküvi 75 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺20.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035224/nexustrade/products/omlltel3yob8jwdc1vst.png" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afibon Karamelli Çubuk Şeker 6,7 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺5.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041234/nexustrade/products/yx7g3ftv4ormda4dimut.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Tatlı Dost Hindistan Cevizli Gofret 140 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺55.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035288/nexustrade/products/mmoqqxg3o0otdzntxprv.png" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afibon Portakallı Çubuk Şeker 6,7 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺5.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035043/nexustrade/products/ad421bjxecnlrnkw0bsy.png" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afibon Elmalı Çubuk Şeker 6,7 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺5.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777036099/nexustrade/products/ihindffvx5ylwxmpf0o6.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Çoko Çubuk 55 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺40.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035137/nexustrade/products/rrfxf6humk7mic35yn6f.png" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afibon Karamel Aromalı Yumuşak Şeker 80 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺40.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777034903/nexustrade/products/jjfltrpfiaax8v8ubhdy.png" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afibon Ekşi Karışık Meyveli Yumuşak Şeker 80 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺40.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777042424/nexustrade/products/y9sitluauinaypoumkwr.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Lolipop Meyve Aromalı Sert Şeker 10 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺5.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041138/nexustrade/products/ufivkgc2xjzymskx4w59.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Sütlü Finger Bisküvi 140 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺25.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777040947/nexustrade/products/ewqunit8jptszxb2j9ia.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Sade Petibör Bisküvi 180 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺35.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777036358/nexustrade/products/nsts8fl72tyfhjw5rorr.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Kakaolu Petibör Bisküvi 180 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺35.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041907/nexustrade/products/buxurqnx78nrgkli3w8i.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afido Kornet 25 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺20.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="atistirmalik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777035344/nexustrade/products/bzzi2svt7qsnjneohz1z.jpg" alt="Kuruyemiş">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Atıştırmalık</span>
+                    <h3>Afia Afibon Yumuşak Şeker 80 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺40.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            
+
+
+            <!-- İçecek 1 -->
+            <div class="product-card" data-category="icecek">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777042178/nexustrade/products/ciovsii93s8dbxpwjumd.jpg" alt="İçecek">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Doğal İçecekler</span>
+                    <h3>Afia Keyfim Kola 1 Lt</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺55.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="icecek">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777036408/nexustrade/products/prfhbrl5ugy8bmprqlor.jpg" alt="İçecek">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Doğal İçecekler</span>
+                    <h3>Afia Keyfim Gazoz 1 Lt</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺55.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="product-card" data-category="icecek">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777042864/nexustrade/products/ovjouk7o04ybogtygmaw.jpg" alt="İçecek">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Doğal İçecekler</span>
+                    <h3>Afia Sıcak Çikolata 22 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺15.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="icecek">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777034243/nexustrade/products/i4n5exyftucolat1bltu.jpg" alt="İçecek">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Doğal İçecekler</span>
+                    <h3>Afia 2'si 1 Arada Kahve 14Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺10.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="icecek">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777034469/nexustrade/products/wky8i2hmy4ulwe7avxru.jpg" alt="İçecek">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Doğal İçecekler</span>
+                    <h3>Afia 3'ü 1 Arada Kahve 18Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺10.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="icecek">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777042255/nexustrade/products/chuwxxiyhk2jxhu5wjaw.jpg" alt="İçecek">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Doğal İçecekler</span>
+                    <h3>Afia Keyfim Portakallı Gazoz 1 Lt</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺55.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="icecek">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777034835/nexustrade/products/js1nisocuhp1tf9whiqp.png" alt="İçecek">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Doğal İçecekler</span>
+                    <h3>Afia Afibon Çilekli Çubuk Şeker 6,7 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺5.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Yöresel 1 -->
+            <div class="product-card" data-category="kahvaltilik">
+                <div class="product-image">
+                    <img src="https://res.cloudinary.com/dern0e2se/image/upload/v1777041320/nexustrade/products/aigvzixpt0dkzhjqgjw5.jpg" alt="Yöresel">
+                    <div class="image-overlay">
+                        <button class="quick-view">Hızlı Bak</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Kahvaltılık</span>
+                    <h3>Afia Topçikom Çikolatalı Tahıl Gevreği 250 Gr</h3>
+                    <div class="product-bottom">
+                        <p class="price">₺90.00</p>
+                        <button class="btn-add-cart" aria-label="Sepete Ekle">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div class="product-modal-overlay" id="product-modal-overlay"></div>
+    <div class="product-modal" id="product-modal">
+        <button class="close-modal-btn" id="close-modal-btn">&times;</button>
+        <div class="modal-content">
+            <div class="modal-image">
+                <img id="modal-product-img" src="" alt="Ürün Görseli">
+            </div>
+            <div class="modal-info">
+                <span class="modal-category" id="modal-product-category">Kategori</span>
+                <h2 class="modal-title" id="modal-product-title">Ürün Adı</h2>
+                <p class="modal-price" id="modal-product-price">₺0.00</p>
+                <div class="modal-description">
+                    <p>Uluçınar Afia'nın taptaze ve doğal ürünlerinden biri. Özenle hazırlanmış, sofralarınıza lezzet katacak harika bir seçim.</p>
+                </div>
+                
+                <div class="modal-actions">
+                    <div class="quantity-controls modal-qty">
+                        <button class="qty-btn" id="modal-qty-minus">-</button>
+                        <span id="modal-qty-value">1</span>
+                        <button class="qty-btn" id="modal-qty-plus">+</button>
+                    </div>
+                    <button class="btn-primary" id="modal-add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Sepetim</h2>
+            <button class="close-btn" id="close-cart-btn">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Boş sepet durumu -->
+            <div class="empty-cart-msg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--border-color); margin-bottom: 15px;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <p>Sepetinizde henüz ürün bulunmuyor.</p>
+            </div>
+            <!-- Örnek sepet ürünü (Javascript ile dinamik eklenecek, tasarımı görmek için eklendi) -->
+            <!--
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=100&q=80" alt="Ürün">
+                <div class="cart-item-info">
+                    <h4>Örnek Tatlı Ürünü</h4>
+                    <p class="cart-item-price">₺120.00</p>
+                    <div class="quantity-controls">
+                        <button class="qty-btn">-</button>
+                        <span>1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <button class="remove-item">&times;</button>
+            </div>
+            -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Toplam:</span>
+                <span id="cart-total-price">₺0.00</span>
+            </div>
+            <button class="btn-primary btn-full checkout-btn">Siparişi Tamamla</button>
+        </div>
+    </aside>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

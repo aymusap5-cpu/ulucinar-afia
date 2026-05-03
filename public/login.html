@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uluçınar Afia | Giriş Yap</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-container">
+        <a href="index.html" class="back-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            Ana Sayfaya Dön
+        </a>
+        
+        <div class="auth-card">
+            <div class="auth-header">
+                <h2>Hoş Geldiniz</h2>
+                <p>Favori lezzetlerinizi sipariş etmek için giriş yapın.</p>
+            </div>
+            
+            <form class="auth-form" id="login-form">
+                <div class="form-group">
+                    <label for="login-phone">Telefon Numarası</label>
+                    <input type="tel" id="login-phone" placeholder="05XX XXX XX XX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Şifre</label>
+                    <input type="password" id="login-password" placeholder="Şifreniz" required>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox"> Beni Hatırla
+                    </label>
+                    <a href="#" class="forgot-password">Şifremi Unuttum</a>
+                </div>
+
+                <button type="submit" class="btn-primary btn-full">Giriş Yap</button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Henüz hesabınız yok mu? <a href="register.html">Hemen Kayıt Olun</a></p>
+            </div>
+        </div>
+    </div>
+    <script>
+        const form = document.getElementById('login-form');
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const btn = form.querySelector('button[type="submit"]');
+            btn.textContent = 'Giriş Yapılıyor...';
+            btn.disabled = true;
+
+            const loginData = {
+                phone: document.getElementById('login-phone').value,
+                password: document.getElementById('login-password').value
+            };
+
+            try {
+                const response = await fetch('/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(loginData)
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    // Kullanıcı bilgilerini localStorage'a kaydet (basit session yönetimi)
+                    localStorage.setItem('user', JSON.stringify(data.user));
+                    window.location.href = 'index.html';
+                } else {
+                    alert('Hata: ' + data.message);
+                    btn.textContent = 'Giriş Yap';
+                    btn.disabled = false;
+                }
+            } catch (error) {
+                alert('Bir hata oluştu. Lütfen tekrar deneyin.');
+                btn.textContent = 'Giriş Yap';
+                btn.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
